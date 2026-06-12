@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>项目展示 - Devin</title>
+  <meta name="description" content="Devin的项目作品集">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">De</a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">首页</a>
+        <a href="about.html" class="nav-link">关于我</a>
+        <a href="projects.html" class="nav-link active">项目</a>
+        <a href="contact.html" class="nav-link nav-cta">联系我</a>
+      </div>
+      <div class="nav-hamburger" role="button" aria-label="菜单"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+  <div class="page-hero">
+    <div class="container">
+      <div class="section-tag animate-in">作品集</div>
+      <h1 class="page-hero-title animate-in">我的<span style="background:var(--gradient-text);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">项目</span></h1>
+      <p class="page-hero-desc animate-in">每个项目背后都有一个故事，每段代码都承载着解决真实问题的思考</p>
+    </div>
+  </div>
+  <section class="section">
+    <div class="container">
+      <div class="projects-filter animate-in"><button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="全栈应用">全栈应用</button>
+        <button class="filter-btn" data-filter="AI 应用">AI 应用</button>
+        <button class="filter-btn" data-filter="数据可视化">数据可视化</button>
+        <button class="filter-btn" data-filter="开源工具">开源工具</button>
+        <button class="filter-btn" data-filter="个人项目">个人项目</button>
+        <button class="filter-btn" data-filter="DevOps">DevOps</button></div>
+      <div class="projects-grid">
+        <div class="card project-card animate-in" data-category="全栈应用">
+          <div class="project-img">
+            <img src="https://picsum.photos/seed/cloudflow/800/450" alt="CloudFlow 工作流平台" loading="lazy">
+            <div class="project-img-overlay"></div>
+            <span class="project-category-badge">全栈应用</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">CloudFlow 工作流平台</h3>
+            <p class="project-desc">企业级低代码工作流平台，支持可视化流程设计、自动化执行和实时监控。帮助企业减少80%的重复工作。</p>
+            <div class="project-tags"><span class="project-tag">React</span><span class="project-tag">Node.js</span><span class="project-tag">PostgreSQL</span><span class="project-tag">Docker</span></div>
+            <div class="project-links"><a href="https://cloudflow.demo.com" class="btn btn-primary btn-sm" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>在线演示</a><a href="https://github.com/zhangmingyuan/cloudflow" class="btn btn-outline btn-sm" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>GitHub</a></div>
+          </div>
+        </div>
+        <div class="card project-card animate-in" data-category="AI 应用">
+          <div class="project-img">
+            <img src="https://picsum.photos/seed/aiwriter/800/450" alt="AI 写作助手" loading="lazy">
+            <div class="project-img-overlay"></div>
+            <span class="project-category-badge">AI 应用</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">AI 写作助手</h3>
+            <p class="project-desc">基于大语言模型的智能写作工具，支持多种写作风格，内置语法检查和内容优化建议。</p>
+            <div class="project-tags"><span class="project-tag">Python</span><span class="project-tag">FastAPI</span><span class="project-tag">React</span><span class="project-tag">OpenAI API</span></div>
+            <div class="project-links"><a href="https://aiwriter.demo.com" class="btn btn-primary btn-sm" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>在线演示</a><a href="https://github.com/zhangmingyuan/ai-writer" class="btn btn-outline btn-sm" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>GitHub</a></div>
+          </div>
+        </div>
+        <div class="card project-card animate-in" data-category="数据可视化">
+          <div class="project-img">
+            <img src="https://picsum.photos/seed/dashboard/800/450" alt="实时数据大屏" loading="lazy">
+            <div class="project-img-overlay"></div>
+            <span class="project-category-badge">数据可视化</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">实时数据大屏</h3>
+            <p class="project-desc">基于 WebSocket 的实时数据可视化大屏系统，支持自定义图表、数据源接入和多屏联动。</p>
+            <div class="project-tags"><span class="project-tag">Vue.js</span><span class="project-tag">D3.js</span><span class="project-tag">WebSocket</span><span class="project-tag">Go</span></div>
+            <div class="project-links"><a href="https://dashboard.demo.com" class="btn btn-primary btn-sm" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>在线演示</a><a href="https://github.com/zhangmingyuan/realtime-dashboard" class="btn btn-outline btn-sm" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>GitHub</a></div>
+          </div>
+        </div>
+        <div class="card project-card animate-in" data-category="开源工具">
+          <div class="project-img">
+            <img src="https://picsum.photos/seed/uikit/800/450" alt="开源 UI 组件库" loading="lazy">
+            <div class="project-img-overlay"></div>
+            <span class="project-category-badge">开源工具</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">开源 UI 组件库</h3>
+            <p class="project-desc">高质量 React 组件库，包含60+组件，支持主题定制，TypeScript 完整支持，npm 月下载量50k+。</p>
+            <div class="project-tags"><span class="project-tag">React</span><span class="project-tag">TypeScript</span><span class="project-tag">Storybook</span><span class="project-tag">Rollup</span></div>
+            <div class="project-links"><a href="https://spark-ui.demo.com" class="btn btn-primary btn-sm" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>在线演示</a><a href="https://github.com/zhangmingyuan/spark-ui" class="btn btn-outline btn-sm" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>GitHub</a></div>
+          </div>
+        </div>
+        <div class="card project-card animate-in" data-category="个人项目">
+          <div class="project-img">
+            <img src="https://picsum.photos/seed/blog/800/450" alt="个人博客系统" loading="lazy">
+            <div class="project-img-overlay"></div>
+            <span class="project-category-badge">个人项目</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">个人博客系统</h3>
+            <p class="project-desc">基于 Next.js 的高性能博客平台，支持 MDX、代码高亮、全文搜索，Lighthouse 得分满分。</p>
+            <div class="project-tags"><span class="project-tag">Next.js</span><span class="project-tag">MDX</span><span class="project-tag">Tailwind CSS</span><span class="project-tag">Vercel</span></div>
+            <div class="project-links"><a href="https://blog.zhangmingyuan.dev" class="btn btn-primary btn-sm" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>在线演示</a><a href="https://github.com/zhangmingyuan/blog" class="btn btn-outline btn-sm" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>GitHub</a></div>
+          </div>
+        </div>
+        <div class="card project-card animate-in" data-category="DevOps">
+          <div class="project-img">
+            <img src="https://picsum.photos/seed/monitor/800/450" alt="微服务监控平台" loading="lazy">
+            <div class="project-img-overlay"></div>
+            <span class="project-category-badge">DevOps</span>
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">微服务监控平台</h3>
+            <p class="project-desc">Kubernetes 微服务监控解决方案，集成 Prometheus、Grafana，支持告警、链路追踪和日志聚合。</p>
+            <div class="project-tags"><span class="project-tag">Go</span><span class="project-tag">Kubernetes</span><span class="project-tag">Prometheus</span><span class="project-tag">Grafana</span></div>
+            <div class="project-links"><a href="https://github.com/zhangmingyuan/k8s-monitor" class="btn btn-outline btn-sm" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>GitHub</a></div>
+          </div>
+        </div></div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-logo">De</span>
+        <span class="footer-text">© 2026 Devin. 用 ❤️ 构建</span>
+        <div class="footer-links">
+          <a href="index.html" class="footer-link">首页</a>
+          <a href="about.html" class="footer-link">关于</a>
+          <a href="contact.html" class="footer-link">联系</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

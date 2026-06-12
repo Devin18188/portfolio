@@ -1,0 +1,130 @@
+{
+  "personal": {
+    "name": "Devin",
+    "title": "全栈工程师 & 创意开发者",
+    "tagline": "用代码构建优雅的数字体验",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=zhangmingyuan",
+    "email": "zhangmingyuan@example.com",
+    "phone": "+86 138-0000-0000",
+    "location": "北京，中国",
+    "bio": "我是一名热爱技术与设计的全栈工程师，拥有5年以上的Web开发经验。专注于构建高性能、用户友好的应用程序。我相信好的代码不仅要能运行，还要优雅、可维护。",
+    "longBio": "毕业于北京大学计算机科学专业，曾在多家科技公司担任高级工程师。我热衷于探索新技术，从前端框架到后端架构，从数据库优化到云原生部署，每一个技术挑战都令我兴奋。\n\n业余时间，我喜欢为开源社区贡献代码，写技术博客分享经验，以及用摄影记录生活中的美好瞬间。"
+  },
+  "social": {
+    "github": "https://github.com/zhangmingyuan",
+    "linkedin": "https://linkedin.com/in/zhangmingyuan",
+    "twitter": "https://twitter.com/zhangmingyuan",
+    "blog": "https://blog.zhangmingyuan.dev"
+  },
+  "skills": {
+    "frontend": ["React", "Vue.js", "TypeScript", "Next.js", "Tailwind CSS", "Three.js"],
+    "backend": ["Node.js", "Python", "Go", "FastAPI", "PostgreSQL", "Redis"],
+    "devops": ["Docker", "Kubernetes", "AWS", "GitHub Actions", "Nginx", "Terraform"],
+    "tools": ["Git", "Figma", "VS Code", "Postman", "Jira", "Notion"]
+  },
+  "experience": [
+    {
+      "company": "字节跳动",
+      "role": "高级全栈工程师",
+      "period": "2022 - 至今",
+      "description": "负责核心业务平台的架构设计与开发，带领5人团队完成多个关键项目"
+    },
+    {
+      "company": "阿里云",
+      "role": "后端工程师",
+      "period": "2020 - 2022",
+      "description": "参与云产品控制台开发，优化系统性能，使页面加载速度提升60%"
+    },
+    {
+      "company": "美团",
+      "role": "前端工程师",
+      "period": "2019 - 2020",
+      "description": "开发外卖配送系统前端，日活用户超过500万"
+    }
+  ],
+  "education": [
+    {
+      "school": "北京大学",
+      "degree": "计算机科学与技术 学士",
+      "period": "2015 - 2019"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "name": "CloudFlow 工作流平台",
+      "description": "企业级低代码工作流平台，支持可视化流程设计、自动化执行和实时监控。帮助企业减少80%的重复工作。",
+      "image": "https://picsum.photos/seed/cloudflow/800/450",
+      "tags": ["React", "Node.js", "PostgreSQL", "Docker"],
+      "category": "全栈应用",
+      "github": "https://github.com/zhangmingyuan/cloudflow",
+      "demo": "https://cloudflow.demo.com",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "name": "AI 写作助手",
+      "description": "基于大语言模型的智能写作工具，支持多种写作风格，内置语法检查和内容优化建议。",
+      "image": "https://picsum.photos/seed/aiwriter/800/450",
+      "tags": ["Python", "FastAPI", "React", "OpenAI API"],
+      "category": "AI 应用",
+      "github": "https://github.com/zhangmingyuan/ai-writer",
+      "demo": "https://aiwriter.demo.com",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "name": "实时数据大屏",
+      "description": "基于 WebSocket 的实时数据可视化大屏系统，支持自定义图表、数据源接入和多屏联动。",
+      "image": "https://picsum.photos/seed/dashboard/800/450",
+      "tags": ["Vue.js", "D3.js", "WebSocket", "Go"],
+      "category": "数据可视化",
+      "github": "https://github.com/zhangmingyuan/realtime-dashboard",
+      "demo": "https://dashboard.demo.com",
+      "featured": true
+    },
+    {
+      "id": 4,
+      "name": "开源 UI 组件库",
+      "description": "高质量 React 组件库，包含60+组件，支持主题定制，TypeScript 完整支持，npm 月下载量50k+。",
+      "image": "https://picsum.photos/seed/uikit/800/450",
+      "tags": ["React", "TypeScript", "Storybook", "Rollup"],
+      "category": "开源工具",
+      "github": "https://github.com/zhangmingyuan/spark-ui",
+      "demo": "https://spark-ui.demo.com",
+      "featured": false
+    },
+    {
+      "id": 5,
+      "name": "个人博客系统",
+      "description": "基于 Next.js 的高性能博客平台，支持 MDX、代码高亮、全文搜索，Lighthouse 得分满分。",
+      "image": "https://picsum.photos/seed/blog/800/450",
+      "tags": ["Next.js", "MDX", "Tailwind CSS", "Vercel"],
+      "category": "个人项目",
+      "github": "https://github.com/zhangmingyuan/blog",
+      "demo": "https://blog.zhangmingyuan.dev",
+      "featured": false
+    },
+    {
+      "id": 6,
+      "name": "微服务监控平台",
+      "description": "Kubernetes 微服务监控解决方案，集成 Prometheus、Grafana，支持告警、链路追踪和日志聚合。",
+      "image": "https://picsum.photos/seed/monitor/800/450",
+      "tags": ["Go", "Kubernetes", "Prometheus", "Grafana"],
+      "category": "DevOps",
+      "github": "https://github.com/zhangmingyuan/k8s-monitor",
+      "demo": "",
+      "featured": false
+    }
+  ],
+  "stats": {
+    "yearsExperience": 5,
+    "projectsCompleted": 30,
+    "githubStars": 1200,
+    "coffeePerDay": 3
+  },
+  "seo": {
+    "keywords": "全栈工程师, React, Node.js, 前端开发, 后端开发, 张明远",
+    "description": "Devin的个人作品集 - 全栈工程师，专注于构建高性能Web应用"
+  }
+}
