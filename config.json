@@ -1,12 +1,12 @@
 {
   "personal": {
     "name": "Devin",
-    "title": "全栈工程师 & 创意开发者",
+    "title": "全栈架构师 & 技术运营专家",
     "tagline": "用代码构建优雅的数字体验",
     "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=zhangmingyuan",
-    "email": "zhangmingyuan@example.com",
-    "phone": "+86 138-0000-0000",
-    "location": "北京，中国",
+    "email": "",
+    "phone": "",
+    "location": "",
     "bio": "我是一名热爱技术与设计的全栈工程师，拥有5年以上的Web开发经验。专注于构建高性能、用户友好的应用程序。我相信好的代码不仅要能运行，还要优雅、可维护。",
     "longBio": "毕业于北京大学计算机科学专业，曾在多家科技公司担任高级工程师。我热衷于探索新技术，从前端框架到后端架构，从数据库优化到云原生部署，每一个技术挑战都令我兴奋。\n\n业余时间，我喜欢为开源社区贡献代码，写技术博客分享经验，以及用摄影记录生活中的美好瞬间。"
   },
